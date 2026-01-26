@@ -76,7 +76,7 @@
   },
   "dependencies": {
     "@e18e/web-features-codemods": "^0.2.0",
-    "unplugin": "^2.3.4"
+    "unplugin": "^3.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
