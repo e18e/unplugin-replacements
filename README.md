@@ -77,6 +77,14 @@ replacements({
 - [@e18e/mcp](https://github.com/e18e/mcp) - MCP server which advises agents on modernizations and performance improvements.
 - [module-replacements](https://github.com/es-tooling/module-replacements) - A community maintained data set of modern module replacements.
 
+## Sponsors
+
+<p align="center">
+  <a href="https://e18e.dev/sponsor">
+    <img src="https://e18e.dev/sponsors.svg" alt="e18e community sponsors" />
+  </a>
+</p>
+
 ## License
 
 MIT
